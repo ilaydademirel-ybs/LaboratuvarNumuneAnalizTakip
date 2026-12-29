@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LaboratuvarNumuneAnalizTakip.BLL/LaboratuvarNumuneAnalizTakip.BLL.csproj" />
+  <Project Path="LaboratuvarNumuneAnalizTakip.DAL/LaboratuvarNumuneAnalizTakip.DAL.csproj" />
+  <Project Path="LaboratuvarNumuneAnalizTakip.Entity/LaboratuvarNumuneAnalizTakip.Entity.csproj" />
+  <Project Path="LaboratuvarNumuneAnalizTakip.UI/LaboratuvarNumuneAnalizTakip.UI.csproj" DefaultStartup="true" />
+</Solution>

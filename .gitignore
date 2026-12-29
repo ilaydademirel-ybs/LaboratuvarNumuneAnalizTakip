@@ -1,0 +1,6 @@
+.vs/
+bin/
+obj/
+*.user
+baglanti.txt
+*.csv
