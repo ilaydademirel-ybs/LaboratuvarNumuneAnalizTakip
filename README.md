@@ -64,7 +64,7 @@ Başlangıç: `schema.sql` ve `seed.sql` çalıştırılmış olmalı.
 | 1 | `NUM-2026-015` numunesini kaydet | "Numune kaydedildi" |
 | 2 | Aynı kodu tekrar kaydet | "zaten kayıtlı" uyarısı |
 | 3 | 015 için analiz isteği oluştur | İstek oluşur |
-| 4 | 015 için | 4 | 015 için farklı türde ikinci istek oluştur | İkinci istek oluşur | oluştur | İkinci istek oluşur |
+| 4 | 015 için farklı türde ikinci istek oluştur | İkinci istek oluşur |
 | 5 | Analiz İşlemi ekranını aç | İstekler "Bekliyor" görünür |
 | 6 | Birini seçip Analizi Başlat | "İşlemde", işlem tarihi dolu |
 | 7 | Sonuç boşken Analizi Tamamla | Uyarı, durum değişmez |
